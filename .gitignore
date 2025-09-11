@@ -205,3 +205,42 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Databases and binary artifacts
+*.db
+*.sqlite3
+*.bin
+*.pickle
+tesla_db/
+ccms.db
+
+# Archives
+*.zip
+
+# Tooling cache
+.deepeval/
+
+# Python version file
+.python-version
+
+# Dependency lock (ignore if not enforcing reproducibility)
+uv.lock
